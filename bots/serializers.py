@@ -58,7 +58,7 @@ class CommandSerializer(serializers.ModelSerializer):
     class Meta:
         model = Command
         fields = [
-            'id', 'name', 'comm', 'slug',
+            'id', 'name', 'slug',
             'usage_count', 'created_at', 'updated_at'
         ]   
         read_only_fields = ['id', 'created_at', 'updated_at', 'usage_count']
@@ -68,7 +68,7 @@ class CommandSerializer(serializers.ModelSerializer):
     
 class PendingCommandSerializer(serializers.Serializer):
     id = serializers.IntegerField()
-    command = serializers.CharField(source='command.comm')
+    command = serializers.CharField(source='command.slug')
 
 class AckCommandSerializer(serializers.Serializer):
     command_id = serializers.IntegerField()
