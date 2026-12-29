@@ -37,4 +37,4 @@ class History(models.Model):
 		return self.raspberry.slug + " - " + self.created_at.strftime("%m/%d/%Y %H:%M:%S")
 
 	class Meta:
-		ordering = ['created_at']
+		ordering = ['-created_at']
