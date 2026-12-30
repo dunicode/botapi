@@ -8,3 +8,4 @@ gunicorn==23.0.0
 idna==3.11
 django-cors-headers==4.9.0
 django-environ==0.8.0
+whitenoise==6.9.0
